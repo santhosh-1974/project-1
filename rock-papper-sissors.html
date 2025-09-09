@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>rock-papper-sissors</title>
+    <link rel="stylesheet" href="../css/rock-papper-sissors.css">
+</head>
+<body>
+    <h1>Rock-Paper-Sissors.</h1>
+    <div class="items">
+        <button onclick="playGame('rock')">🪨</button>
+        <button onclick="playGame('paper')">🗞️</button>
+        <button onclick="playGame('scissors')">✂️</button>
+    </div>
+    <div id="content">
+        <div class="display_label">PLAYER : 
+            <span id="Player_outcome">None</span>
+        </div>
+        <div class="display_label">COMPUTER : 
+            <span id="computer_outcome">None</span>
+        </div>
+        <h1 id="won_or_lose">PLAY THE GAME</h1>
+        <div class="display_label">Player Score : 
+            <div id="player_score" style="color: green;">0</div>
+        </div>
+        <div class="display_label">Computer Score : 
+            <div id="computer_score" style="color: red;">0</div>
+        </div>
+    </div>
+    <script src="../js/rock-papper-sissors..js"></script>
+</body>
+</html>
